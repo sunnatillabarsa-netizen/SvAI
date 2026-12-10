@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sv Edge AI</string>
+    <string name="accessibility_service_label">Sv Edge AI (Ekranni ko'rish va boshqarish)</string>
+    <string name="accessibility_service_description">Sv Edge AI ilovasi ekranni ko'rishi, o'yin va ilovalarni boshqarishi hamda matnlarni tezkor tahrirlashi uchun kerak.</string>
+</resources>
